@@ -1,0 +1,5 @@
+{
+  "name": "MentalHealth",
+  "description": "An application to help users monitor their emotional well-being, log mood states, track healthy habits, access supportive content, and share their feelings.",
+  "requestFramePermissions": []
+}
